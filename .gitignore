@@ -1,0 +1,18 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+publish/
+
+# Docker
+.dockerignore
+
+# Environment
+.env
+*.env.local
+
+# Logs
+*.log
+*.DS_Store
